@@ -8,7 +8,7 @@
 ![Storage](https://img.shields.io/badge/Storage-localStorage-18181b?style=flat-square)
 ![Deploy](https://img.shields.io/badge/Deploy-Vercel-18181b?style=flat-square&logo=vercel&logoColor=white)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-fafafa?style=for-the-badge&logo=vercel&logoColor=09090b)](https://expense-tracker-nine-gray-57.vercel.app)
+[![Open Live Demo](./assets/live-demo.svg)](https://expense-tracker-nine-gray-57.vercel.app)
 
 ---
 
