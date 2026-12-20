@@ -2,12 +2,6 @@
 
 **A minimalist, privacy-first personal finance dashboard for setting linked budgets, logging daily expenses, and understanding spending habits — with zero accounts, zero backend, and zero bloat.**
 
-![React](https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&labelColor=18181b&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=flat-square&labelColor=18181b&logo=vite&logoColor=FFD62E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.3-06B6D4?style=flat-square&labelColor=18181b&logo=tailwindcss&logoColor=38BDF8)
-![Storage](https://img.shields.io/badge/Storage-localStorage-E34F26?style=flat-square&labelColor=18181b&logo=html5&logoColor=F97316)
-![Deploy](https://img.shields.io/badge/Deploy-Vercel-10B981?style=flat-square&labelColor=18181b&logo=vercel&logoColor=white)
-
 [![Open Live Demo](./assets/live-demo.svg)](https://expense-tracker-nine-gray-57.vercel.app)
 
 ---
